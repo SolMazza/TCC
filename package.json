@@ -1,0 +1,24 @@
+{
+  "name": "tcc",
+  "version": "1.0.0",
+  "description": "TCC Percorre, projeto de criação de site para Casa de Acolhimento Mirabal",
+  "main": "main.js",
+  "scripts": {
+    "compile:sass": "sass scss:assets/css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SolMazza/TCC.git"
+  },
+  "keywords": ["Mirabal", "TCC", "Casa de Acolhimento", "Projeto", "Bootstrap", "Sass", "HTML", "CSS", "JavaScript"],
+  "author": "Sol Guilloux Mazzarolo",
+  "license": "ISC",
+  "type": "commonjs",
+  "homepage": "https://github.com/SolMazza/TCC#readme",
+  "devDependencies": {
+    "sass": "^1.108.2"
+  },
+  "dependencies": {
+    "bootstrap": "^6.0.0-alpha.2"
+  }
+}
