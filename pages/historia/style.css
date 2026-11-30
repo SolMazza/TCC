@@ -1,3 +1,7 @@
+
+    body{
+        background-color: var(--cor-branco-rosado);
+    }
 .section-1 {
     background-color: var(--cor-magenta);
     width: 100%;
@@ -12,17 +16,18 @@
         display: flex;
         justify-content: space-between;
         align-items: flex-start;
-        gap: 3%;
+        
     }
-
     .conteudo-texto {
-        width: 40%;
+        width: 45%;
 
         h2 {
             margin: 0 0 0.5rem;
+            text-align: center;
         }
 
         p {
+            font-size: 1.5rem;
             margin: 0;
             line-height: 1.2;
         }
@@ -52,21 +57,23 @@
     justify-content: space-around;
     align-items: flex-start;
 
-    .conteudo-texto {
-        width: 35%;
+       .conteudo-texto {
+        width: 45%;
 
         h2 {
             margin: 0 0 0.5rem;
+            text-align: center;
         }
 
         p {
+            font-size: 1.5rem;
             margin: 0;
             line-height: 1.2;
         }
     }
 
     .conteudo-imagem {
-        width: 45%;
+        width: 50%;
 
         img {
             display: block;
@@ -78,6 +85,7 @@
             border-radius: 16px;
         }
     }
+
 }
 
 

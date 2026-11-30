@@ -1,3 +1,7 @@
+body {
+    background-color: var(--cor-branco-rosado);
+}
+
 footer {
     background-color: var(--cor-turquesa);
     width: 100%;
@@ -38,7 +42,7 @@ footer {
             font-size: 3rem;
         }
 
-        a{
+        a {
             transition: all 0.2s ease-in-out;
 
             &:hover {
@@ -82,4 +86,4 @@ footer {
         color: var(--cor-branco-rosado);
 
     }
-}  
+}
