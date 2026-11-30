@@ -23,8 +23,21 @@ main {
     width: 100%;
 }
 
+    a {
+        text-decoration: none;
+        margin-bottom: 0.25rem;
+
+        transition: all 0.2s ease-in-out;
+
+        &:hover {
+            color: var(--cor-magenta);
+            transform: scale(1.05);
+        }
+    }
+
 .navbar {
     padding-bottom: 0 !important;
+    background-color: var(--cor-branco-rosado) !important;
 }
 
 .navbar>.container-fluid {
@@ -152,6 +165,6 @@ main {
     hyphens: auto;
 }
 
-.fg-danger{
+.fg-danger {
     color: var(--cor-salmao-claro);
 }
