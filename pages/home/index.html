@@ -1,17 +1,251 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mirabal</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Fontes links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Sarina&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/4226aba5e2.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../../assets/css/custom.css">
 </head>
 
 <body>
+    <header>
 
+        <nav class="navbar md:navbar-expand theme-claro bg-base text-contrast navbar-magenta-border">
+            <div class="container-fluid">
+
+                <a class="navbar-brand fonte-sarina purpleText d-flex align-items-center gap-2 fontPlusMais" href="#">
+                    <img src="../../imagens/logo/logo-mirabal.png" style="margin: 0;" alt="Logo Mirabal - " width="180"
+                        height="103">
+                    <div class="d-flex flex-column lh-1">
+                        <span>10 anos</span>
+                        <span style="margin-left: 15px;">de luta!</span>
+                    </div>
+                </a>
+
+                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+
+                <dialog class="drawer drawer-end" style="margin-right: 2%;" id="navbarNav">
+                    <div class="drawer-header">
+                        <h5 class="drawer-title">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item ">
+                                <a class="nav-link activeNavBar magentaText fonte-lora fontPlus" aria-current="page"
+                                    href="./index.html">Home</a>
+                            </li>
+
+                            <li class="nav-item ">
+                                <a class="nav-link magentaText fonte-lora fontPlus "
+                                    href="../historia/index.html">História</a>
+                            </li>
+
+                            <li class="nav-item ">
+                                <a class="nav-link magentaText fonte-lora fontPlus" href="../apoie/index.html">Apoie</a>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="nav-link magentaText fonte-lora fontPlus" href="../acoes/index.html">Ações</a>
+                            </li>
+
+                            <li class="nav-item ">
+                                <a class="nav-link magentaText fonte-lora fontPlus"
+                                    href="../festival/index.html">Festival Mirabal</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link magentaText fonte-lora fontPlus"
+                                    href="../contato/index.html">Contato</a>
+                            </li>
+
+                        </ul>
+                    </div>
+                </dialog>
+
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="section-1">
+
+            <div id="carouselExampleDark" class="carousel carousel-overlay slide" data-bs-autoplay="true"
+                data-bs-theme="dark">
+
+                <div class="carousel-inner rounded-5">
+
+                    <div class="carousel-item active" data-bs-interval="4500">
+                        <img src="../../imagens/home/home1.png" class="d-block w-100" alt="Festival Mirabal">
+                    </div>
+
+                    <div class="carousel-item" data-bs-interval="4500">
+                        <img src="../../imagens/fest/fest2.png" class="d-block w-100" alt="Festival Mirabal">
+                    </div>
+
+                    <div class="carousel-item" data-bs-interval="4500">
+                        <img src="../../imagens/apoie/apoie1.png" class="d-block w-100" alt="História da Mirabal">
+                    </div>
+
+                </div>
+
+                <div class="carousel-overlay-controls">
+                    <button class="btn-icon btn-sm btn-subtle theme-danger" type="button"
+                        data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+                        <span class="carousel-icon-prev" aria-hidden="true"></span>
+                    </button>
+
+                    <div class="carousel-indicators ">
+                        <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+
+                        <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+
+                        <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+
+                    <button class="btn-icon btn-sm btn-subtle theme-danger" type="button"
+                        data-bs-target="#carouselExampleDark" data-bs-slide="next">
+                        <span class="carousel-icon-next" aria-hidden="true"></span>
+                    </button>
+                </div>
+
+            </div>
+            <div id="mirabal">
+                <!-- nessa e em outras parte eu tento utilizar a cor dos themas que eu criei, depois eu não consegui e fui criando adapatações, mas queria tentar usar o thema -->
+                <h2 class="theme-magenta theme-contrast "
+                    style="font-style: italic; font-weight: bolder; margin-bottom: none;">CASA DE
+                    ACOLHIMENTO</h2>
+                <h2 class="salmaoClaroText" style="font-weight: bolder; margin-top: none;">MULHERES MIRABAL</h2>
+                <!-- tentei fazer com que os h2 ficassem mais parte um do outro com margin none, mas não consegui muito -->
+                <img src="../../imagens/home/home1TextImg.png" class="img-fluid" alt="...">
+            </div>
+
+        </section>
+        <section class="section-2">
+            <div class="conteudo-texto">
+                <h2 class="fonte-lora purpleText fontMega">Quem Somos?</h2>
+
+                <p class="rosinhaText fontPlus texto-justificado">
+                    Hoje, Porto Alegre oferece <strong>apenas uma casa-abrigo</strong> com 33 vagas
+                    e um Centro de Referência, que não consegue suprir a demanda
+                    de uma cidade com mais de 700 mil mulheres. A Casa Mirabal
+                    surge para combater essa realidade e já <strong style="color: var(--cor-roxo); ">atendeu mais de
+                        1000 mulheres</strong> em situação de violência desde 2016, entre
+                    acolhimentos e abrigamentos.
+                </p>
+            </div>
+
+            <div class="conteudo-imagem">
+                <img src="../../imagens/home/home2.png" class="img-fluid rounded-3" alt="Imagem da Casa Mirabal">
+            </div>
+        </section>
+        <article class="apoie">
+            <h2 class="purpleText fonte-lora fontMega">Seja um Amigo Mirabal</h2>
+            <button class="btn btn-turquesa fonte-lora">Quero Apoiar</button>
+        </article>
+
+        <section class="voluntario">
+            <div class="conteudo-texto">
+                <h2 class="salmaoClaroText fontMega fonte-lora">Seja Voluntária</h2>
+
+                <p class="rosinhaText fontPlus texto-justificado">
+                    Venha contribuir com seu conhecimento e sensibilidade
+                    para apoiar a autonomia e a construção de novos caminhos.
+                </p>
+
+                <button class="btn btn-turquesa fonte-lora">
+                    Ser Voluntária
+                </button>
+            </div>
+
+            <div class="conteudo-imagem">
+                <img src="../../imagens/home/home3.png" class="img-fluid rounded-3" alt="Voluntárias da Casa Mirabal">
+            </div>
+        </section>
+
+        <div class="citacao">
+            <!-- <i class="fa-solid fa-quote-left lg:float-start" style="color: #99143b;"></i> -->
+            <div class="citacao-texto">
+
+                <i class="fa-solid fa-quote-left aspas" aria-hidden="true"></i>
+
+                <cite class="rosinhaText fontPlusMais">
+                    <strong>A Casa Mirabal abriga</strong> aquela mulher com mochila nas
+                    costas que não tem para onde ir porque tem medo de fazer boletim
+                    de ocorrência. <strong>Porque tem medo de denunciar,</strong> por
+                    não ter certeza de que continuará viva depois que sair a medida
+                    protetiva. É nesse espaço que está a Mirabal. E ela é um
+                    <strong>serviço essencial para Porto Alegre e para toda região.</strong>
+                </cite>
+
+            </div>
+
+            <p class="rosinhaText autoria">
+                <strong>- Priscila Voigt.</strong> Uma das Fundadoras da Mirabal
+                e Presidenta Estadual da Unidade Popular (UP)
+            </p>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-conteudo">
+
+            <div class="logo-redes">
+                <img src="../../imagens/footer/logoFooter.png" alt="Logo Mirabal" width="180" height="160">
+
+                <div class="redes-sociais">
+                    <a href=""> <i class="fa-brands fa-instagram " style="color: #fcf6f8;"></i>
+                    </a>
+                    <a href=""> <i class="fa-brands fa-facebook" style="color: #fcf6f8;"></i>
+                    </a>
+                    <a href=""><i class="fa-brands fa-youtube" style="color: #fcf6f8;"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="parceiros">
+                <h2 class="magentaText fontPlus">ORGANIZAÇÃO</h2>
+                <a class="rosinhaText" href="#">Movimento de Mulheres Olga Benário</a>
+                <br>
+                <h2 class="magentaText fontPlus">PARCEIROS</h2>
+                <a class="rosinhaText" href="#">Jornal A Verdade</a>
+                <a class="rosinhaText" href="#">Frente Negra Revolucionária</a>
+                <a class="rosinhaText" href="#">União da Juventude Rebelião</a>
+            </div>
+
+            <div class="endereco">
+                <h2 class="magentaText fontPlus">SEDE</h2>
+                <p class="rosinhaText">
+                    Travessa Engenheiro Acilino de Carvalho, Centro Histórico
+                </p>
+                <p class="rosinhaText">Porto Alegre/RS</p>
+                <br>
+                <p class="rosinhaText">Mulheresmirabal@gmail.com</p>
+                <p class="rosinhaText">(54) 12345-6789</p>
+            </div>
+
+        </div>
+
+        <p class="direitos">
+            Todos os esquerdos reservados ©
+        </p>
+    </footer>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous">
+        </script>
 </body>
 
 </html>

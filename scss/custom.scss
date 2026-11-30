@@ -1,0 +1,157 @@
+@use "../node_modules/bootstrap/scss/bootstrap" with ($theme-colors: ("magenta": ("base": var(--cor-magenta),
+            "contrast": var(--cor-branco-rosado)),
+        "roxo": ("base": var(--cor-roxo),
+            "contrast": var(--cor-branco-rosado)),
+        "turquesa": ("base": var(--cor-turquesa),
+            "contrast": var(--cor-branco-rosado)),
+        "salmao": ("base": var(--cor-salmao),
+            "contrast": var(--cor-branco-rosado)),
+        "claro": ("base": var(--cor-branco-rosado),
+            "contrast": var(--cor-magenta))));
+
+:root {
+    --body-font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --cor-magenta: #ac3458;
+    --cor-branco-rosado: #fff2f6;
+    --cor-roxo: #704690;
+    --cor-turquesa: #45b2b8;
+    --cor-salmao-claro: #f4b7c4;
+    --cor-salmao: #b26081;
+}
+
+main {
+    width: 100%;
+}
+
+.navbar {
+    padding-bottom: 0 !important;
+}
+
+.navbar>.container-fluid {
+    align-items: stretch;
+}
+
+
+.navbar-nav {
+    align-items: stretch;
+}
+
+.navbar-nav .nav-item {
+    display: flex;
+    align-items: stretch;
+}
+
+.drawer-body {
+    padding-bottom: 0 !important;
+    display: flex;
+    align-items: stretch;
+}
+
+.nav-item {
+    display: flex;
+    align-items: stretch;
+    transition: all 0.2s ease-in-out;
+
+    & :hover {
+        background-color: var(--cor-magenta);
+        color: var(--cor-branco-rosado);
+
+        border: 3px solid var(--cor-magenta);
+        border-bottom: none;
+        border-radius: 16px 16px 0 0;
+    }
+
+
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+}
+
+.activeNavBar {
+    border: 3px solid var(--cor-magenta);
+    border-bottom: none;
+    border-radius: 16px 16px 0 0;
+    margin-bottom: -2px;
+    padding-bottom: 1rem;
+    position: relative;
+    z-index: 2;
+}
+
+.fonte-lora {
+    font-family: "Lora", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.fonte-sarina {
+    font-family: "Sarina", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.fontPlusMais {
+    font-size: 2rem;
+}
+
+.fontMega {
+    font-size: 3rem;
+}
+
+.fontPlus {
+    font-size: 1.2rem;
+}
+
+.navbar-magenta-border {
+    border-bottom: 3px solid var(--cor-magenta);
+}
+
+.purpleText {
+    color: var(--cor-roxo);
+}
+
+.salmaoText {
+    color: var(--cor-salmao);
+}
+
+.salmaoClaroText {
+    color: var(--cor-salmao-claro);
+}
+
+.rosinhaText {
+    color: var(--cor-branco-rosado);
+}
+
+
+.magentaText {
+    color: var(--cor-magenta);
+}
+
+.btn-turquesa {
+    background-color: var(--cor-turquesa);
+    color: var(--cor-branco-rosado);
+    border: 2px solid var(--cor-roxo);
+    padding: 0.5rem 2rem;
+    border-radius: 16px;
+    transition: background-color 0.3s ease;
+    font-size: 1.5rem;
+
+    &:hover {
+        background-color: var(--cor-branco-rosado);
+        color: var(--cor-turquesa);
+        transform: scale(1.1);
+    }
+}
+
+
+.texto-justificado {
+    // fazendo o trablalho que o BOOTSTRAP 6 TIROU DO BOOTSTRAP 5, aa
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+}
+
+.fg-danger{
+    color: var(--cor-salmao-claro);
+}
