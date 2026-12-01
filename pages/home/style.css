@@ -3,25 +3,29 @@ main {
     z-index: 1;
     width: 100%;
     min-height: 100vh;
+
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+
     background-color: var(--cor-salmao);
 }
 
-.section-1,
-.section-2 {
-    min-height: 70vh;
-    width: 100%;
+nav {
+    .navbar-brand {
+        font-size: clamp(1.35rem, 2vw, 1.8rem);
+    }
 }
 
 .section-1 {
     background-color: var(--cor-magenta);
+    width: 100%;
+    min-height: 70vh;
     padding: 2rem 4%;
+
     display: flex;
     justify-content: space-around;
-    align-items: flex-start;
-
+    align-items: center;
+    gap: 2rem;
 
     #carouselExampleDark {
         width: 45%;
@@ -31,57 +35,61 @@ main {
         width: 100%;
     }
 
-
-    #mirabal h2 {
-        margin: 0;
-        font-size: 2.2rem;
-        text-align: center;
-        line-height: 1;
-    }
-
-    #mirabal img {
-        margin-top: 0;
-        max-width: 100%;
-        height: 250px;
-        object-fit: cover;
-        object-position: center;
-    }
-
     #carouselExampleDark .carousel-item img {
         display: block;
         width: 100%;
         height: 350px;
         object-fit: cover;
         object-position: center;
+
         border: 3px solid var(--cor-branco-rosado);
         border-radius: 16px;
     }
 
-    @media (max-width: 768px) {
-        #carouselExampleDark {
-            width: 90%;
+    #mirabal {
+        width: 45%;
+        text-align: center;
+
+        h2 {
+            margin: 0;
+            font-size: clamp(2rem, 2.5vw, 2.2rem);
+            line-height: 1.1;
+        }
+
+        img {
+            display: block;
+            margin: 1rem auto 0;
+            max-width: 100%;
+            height: 300px;
+            object-fit: contain;
         }
     }
 }
 
 .section-2 {
     background-color: var(--cor-turquesa);
+    width: 100%;
+    min-height: 70vh;
     padding: 2rem 4%;
+
     display: flex;
     justify-content: space-around;
-    align-items: flex-start;
+    align-items: center;
+    gap: 2rem;
 
     .conteudo-texto {
-        width: 35%;
+        width: 45%;
 
         h2 {
             text-align: center;
             margin: 0 0 0.5rem;
+            font-size: clamp(2rem, 3vw, 2.5rem);
         }
 
         p {
             margin: 0;
-            line-height: 1.2;
+            line-height: 1.4;
+            font-size: clamp(1.5rem, 2.5vw, 2rem);
         }
     }
 
@@ -91,9 +99,10 @@ main {
         img {
             display: block;
             width: 100%;
-            height: 350px;
+            height: 450px;
             object-fit: cover;
             object-position: center;
+
             border: 3px solid var(--cor-branco-rosado);
             border-radius: 16px;
         }
@@ -104,10 +113,16 @@ main {
     width: 100%;
     background-color: var(--cor-branco-rosado);
     padding: 2rem 4rem;
+
     display: flex;
     justify-content: space-around;
     align-items: center;
+    gap: 1rem;
 
+    h2 {
+        text-align: center;
+        font-size: clamp(2rem, 2.5vw, 2.5rem);
+    }
 }
 
 .voluntario {
@@ -115,9 +130,11 @@ main {
     width: 100%;
     min-height: 25vh;
     padding: 2rem 4%;
+
     display: flex;
     justify-content: space-around;
-    align-items: flex-start;
+    align-items: center;
+    gap: 2rem;
 
     border-radius: 0 0 40px 40px;
 
@@ -133,7 +150,7 @@ main {
 
         p {
             margin: 0;
-            line-height: 1.2;
+            line-height: 1.4;
         }
 
         button {
@@ -151,16 +168,16 @@ main {
             height: 250px;
             object-fit: cover;
             object-position: center;
+
             border: 3px solid var(--cor-branco-rosado);
             border-radius: 16px;
         }
     }
 }
 
-
 .citacao {
     width: 100%;
-    padding: 4rem 4rem;
+    padding: 4rem 8%;
 
     display: flex;
     flex-direction: column;
@@ -171,7 +188,6 @@ main {
     .citacao-texto {
         position: relative;
         width: 100%;
-        margin-left: auto;
     }
 
     .aspas {
@@ -181,21 +197,22 @@ main {
 
         font-size: 4rem;
         line-height: 1;
-
         color: var(--cor-magenta);
     }
 
     cite {
         display: block;
-        font-size: 2rem;
-        line-height: 1.25;
+        font-size: clamp(1.1rem, 2vw, 2rem);
+        line-height: 1.4;
     }
 
     .autoria {
         align-self: flex-end;
         text-align: right;
+        max-width: 80%;
     }
 }
+
 footer {
     background-color: var(--cor-turquesa);
     width: 100%;
@@ -212,14 +229,13 @@ footer {
     margin-top: -35px;
     border-radius: 40px 40px 0 0;
 
-
     .footer-conteudo {
         width: 100%;
         display: grid;
-        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-columns: repeat(3, 1fr);
         align-items: start;
+        gap: 2rem;
     }
-
 
     .logo-redes {
         display: flex;
@@ -230,13 +246,15 @@ footer {
 
     .redes-sociais {
         display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
         gap: 1.5rem;
 
         i {
             font-size: 3rem;
         }
 
-        a{
+        a {
             transition: all 0.2s ease-in-out;
 
             &:hover {
@@ -261,7 +279,7 @@ footer {
     a {
         text-decoration: none;
         margin-bottom: 0.25rem;
-
+        overflow-wrap: anywhere;
         transition: all 0.2s ease-in-out;
 
         &:hover {
@@ -278,6 +296,145 @@ footer {
         margin: 1rem 0 0;
         text-align: center;
         color: var(--cor-branco-rosado);
+    }
+}
 
+@media (max-width: 768px) {
+
+    .section-1 {
+        flex-direction: column;
+
+        #carouselExampleDark,
+        #mirabal {
+            width: 90%;
+        }
+    }
+
+    .section-2,
+    .voluntario {
+        flex-direction: column;
+
+        .conteudo-texto,
+        .conteudo-imagem {
+            width: 100%;
+        }
+    }
+
+    .section-2 .conteudo-imagem img {
+        height: 350px;
+    }
+
+    .apoie {
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .citacao {
+        padding: 3rem 8%;
+
+        .aspas {
+            left: -2rem;
+            font-size: 3rem;
+        }
+
+        .autoria {
+            max-width: 100%;
+        }
+    }
+
+    footer  {
+        .footer-conteudo{
+        grid-template-columns: repeat(2, 1fr);
+        }
+        
+    }
+}
+
+@media (max-width: 480px) {
+
+    .section-1,
+    .section-2,
+    .voluntario {
+        padding: 1.5rem 5%;
+        gap: 1.5rem;
+    }
+
+    .section-1 {
+
+        #carouselExampleDark,
+        #mirabal {
+            width: 100%;
+        }
+
+        #carouselExampleDark .carousel-item img {
+            height: 230px;
+        }
+
+        #mirabal img {
+            height: auto;
+            max-height: 200px;
+        }
+    }
+
+    .section-2 {
+        .conteudo-texto p {
+            font-size: 1rem;
+        }
+
+        .conteudo-imagem img {
+            height: 250px;
+        }
+    }
+
+    .voluntario .conteudo-imagem img {
+        height: 220px;
+    }
+
+    .apoie {
+        padding: 1.5rem 5%;
+        flex-direction: column;
+    }
+
+    .citacao {
+        padding: 3rem 10%;
+
+        .aspas {
+            left: -1.5rem;
+            top: -1.5rem;
+            font-size: 2.5rem;
+        }
+
+        cite {
+            font-size: 1.1rem;
+        }
+
+        .autoria {
+            font-size: 0.9rem;
+        }
+    }
+
+    footer {
+        padding: 2rem 5% 1rem;
+
+        .footer-conteudo {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            justify-items: center;
+        }
+
+        .parceiros,
+        .endereco {
+            align-items: center;
+            text-align: center;
+        }
+
+        .logo-redes img {
+            max-width: 150px;
+            height: auto;
+        }
+
+        .redes-sociais i {
+            font-size: 2.5rem;
+        }
     }
 }
