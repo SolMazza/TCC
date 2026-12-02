@@ -19553,6 +19553,8 @@ a:hover {
 
 .navbar-toggler:hover {
   background-color: var(--cor-turquesa);
+}
+.navbar-toggler:hover .navbar-toggler-icon {
   color: var(--cor-branco-rosado);
 }
 

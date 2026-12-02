@@ -103,7 +103,11 @@ a {
 
 .navbar-toggler:hover {
     background-color: var(--cor-turquesa);
-    color: var(--cor-branco-rosado);
+
+    .navbar-toggler-icon{
+        
+        color: var(--cor-branco-rosado);
+    }
 }
 
 .navbar-toggler:focus,

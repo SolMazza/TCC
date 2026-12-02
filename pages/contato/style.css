@@ -2,6 +2,54 @@ body {
     background-color: var(--cor-branco-rosado);
 }
 
+nav {
+
+    .navbar-brand {
+        font-size: clamp(1.35rem, 2vw, 1.8rem);
+    }
+
+    .navbar-toggler-icon {
+        color: var(--cor-magenta);
+    }
+}
+
+.section-1 {
+    width: 100%;
+    min-height: 80dvh;
+    display: block;
+    padding: 1rem 0 0.2rem 0;
+
+    .titulo-secao {
+        text-align: center;
+        font-size: clamp(2.5rem, 3vw, 3rem);
+    }
+
+    .textContato {
+        display: flex;
+        justify-content: center;
+
+        div {
+            width: 40%;
+        }
+    }
+
+    .container-img {
+        display: flex;
+        justify-content: center;
+        margin-top: 2rem;
+
+        img {
+            width: 80%;
+            height: auto;
+            border-radius: 16px;
+            object-fit: cover;
+            object-position: center;
+            border: 3px solid var(--cor-turquesa);
+        }
+    }
+
+}
+
 footer {
     background-color: var(--cor-turquesa);
     width: 100%;
@@ -15,7 +63,6 @@ footer {
 
     position: relative;
     z-index: 2;
-    margin-top: -35px;
     border-radius: 40px 40px 0 0;
 
 
@@ -86,4 +133,88 @@ footer {
         color: var(--cor-branco-rosado);
 
     }
+}
+
+@media (max-width: 768px) {
+    .section-1 {
+
+        .textContato {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+
+            div {
+                width: 80%;
+            }
+        }
+    }
+
+    footer .footer-conteudo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .section-1 {
+        .titulo-secao {
+            font-size: clamp(2rem, 3vw, 2.5rem);
+        }
+
+        .textContato {
+            margin-left: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem 0;
+
+            div {
+                width: 100%;
+            }
+        }
+
+
+        .container-img {
+
+            img {
+                width: 90%;
+            }
+        }
+    }
+
+    footer {
+        padding: 2rem 5% 1rem;
+
+        .footer-conteudo {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            justify-items: center;
+        }
+
+        .logo-redes {
+            align-items: center;
+
+            img {
+                max-width: 140px;
+                height: auto;
+            }
+        }
+
+        .parceiros,
+        .endereco {
+            align-items: center;
+            text-align: center;
+        }
+
+        .redes-sociais {
+            gap: 1.2rem;
+
+            i {
+                font-size: 2.3rem;
+            }
+        }
+    }
+
 }
