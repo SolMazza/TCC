@@ -19542,10 +19542,37 @@ a:hover {
   z-index: 2;
 }
 
+.drawer {
+  background-color: var(--cor-branco-rosado);
+  color: var(--cor-magenta);
+}
+
+.drawer::backdrop {
+  background-color: rgba(112, 70, 144, 0.45);
+}
+
+.navbar-toggler:hover {
+  background-color: var(--cor-turquesa);
+  color: var(--cor-branco-rosado);
+}
+
+.navbar-toggler:focus,
+.navbar-toggler:active {
+  background-color: var(--cor-branco-rosado);
+  color: var(--cor-magenta);
+  box-shadow: none;
+}
+
 .fonte-lora {
   font-family: "Lora", serif;
   font-weight: 700;
   font-style: normal;
+}
+
+.fonte-lora-italic {
+  font-family: "Lora", serif;
+  font-weight: 700;
+  font-style: italic;
 }
 
 .fonte-sarina {
@@ -19568,6 +19595,10 @@ a:hover {
 
 .navbar-magenta-border {
   border-bottom: 3px solid var(--cor-magenta);
+}
+
+.navbar-turquesa-border {
+  border-bottom: 3px solid var(--cor-turquesa);
 }
 
 .purpleText {

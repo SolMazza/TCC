@@ -23,17 +23,17 @@ main {
     width: 100%;
 }
 
-    a {
-        text-decoration: none;
-        margin-bottom: 0.25rem;
+a {
+    text-decoration: none;
+    margin-bottom: 0.25rem;
 
-        transition: all 0.2s ease-in-out;
+    transition: all 0.2s ease-in-out;
 
-        &:hover {
-            color: var(--cor-magenta);
-            transform: scale(1.05);
-        }
+    &:hover {
+        color: var(--cor-magenta);
+        transform: scale(1.05);
     }
+}
 
 .navbar {
     padding-bottom: 0 !important;
@@ -60,10 +60,12 @@ main {
     align-items: stretch;
 }
 
+
+
 .nav-item {
     display: flex;
     align-items: stretch;
-    transition: all 0.2s ease-in-out;
+    transition: all 0.2s ease-in-out;   
 
     & :hover {
         background-color: var(--cor-magenta);
@@ -73,8 +75,6 @@ main {
         border-bottom: none;
         border-radius: 16px 16px 0 0;
     }
-
-
 }
 
 .nav-link {
@@ -92,10 +92,38 @@ main {
     z-index: 2;
 }
 
+.drawer {
+    background-color: var(--cor-branco-rosado);
+    color: var(--cor-magenta);
+}
+
+.drawer::backdrop {
+    background-color: rgba(112, 70, 144, 0.45);
+}
+
+.navbar-toggler:hover {
+    background-color: var(--cor-turquesa);
+    color: var(--cor-branco-rosado);
+}
+
+.navbar-toggler:focus,
+.navbar-toggler:active {
+    background-color: var(--cor-branco-rosado);
+    color: var(--cor-magenta);
+    box-shadow: none;
+}
+
+
 .fonte-lora {
     font-family: "Lora", serif;
     font-weight: 700;
     font-style: normal;
+}
+
+.fonte-lora-italic {
+    font-family: "Lora", serif;
+    font-weight: 700;
+    font-style: italic;
 }
 
 .fonte-sarina {
@@ -120,6 +148,10 @@ main {
     border-bottom: 3px solid var(--cor-magenta);
 }
 
+.navbar-turquesa-border {
+    border-bottom: 3px solid var(--cor-turquesa);
+}
+
 .purpleText {
     color: var(--cor-roxo);
 }
@@ -127,7 +159,8 @@ main {
 .salmaoText {
     color: var(--cor-salmao);
 }
-.turquesaText{
+
+.turquesaText {
     color: var(--cor-turquesa);
 }
 
