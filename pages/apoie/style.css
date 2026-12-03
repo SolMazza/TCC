@@ -176,6 +176,7 @@ nav {
         .hover {
             color: var(--cor-branco-rosado) !important;
             margin: 0;
+            margin-top: 10px;
             font-size: clamp(1rem, 2vw, 1.2rem);
         }
 
