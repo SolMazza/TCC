@@ -169,14 +169,14 @@ nav {
         }
     }
 
-    button {
+    a {
         min-width: 25dvw;
         max-width: 35dvw;
 
         .hover {
             color: var(--cor-branco-rosado) !important;
             margin: 0;
-            font-size: clamp(1rem, 2vw, 1.5rem);
+            font-size: clamp(1rem, 2vw, 1.2rem);
         }
 
         &:hover {
@@ -185,10 +185,6 @@ nav {
             }
         }
 
-
-        .btn-turquesa {
-            font-size: clamp(1rem, 2vw, 1.5rem);
-        }
     }
 
 
