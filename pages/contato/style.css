@@ -173,6 +173,10 @@ footer {
             div {
                 width: 100%;
             }
+            a{
+                width: 80%;
+                font-size: clamp(1rem, 1vw, 1rem);
+            }
         }
 
 
