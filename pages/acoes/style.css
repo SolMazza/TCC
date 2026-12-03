@@ -99,6 +99,22 @@ nav {
     }
 }
 
+.section-1 {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+    .containerText {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+
+        p{
+            width: 60%;
+        }
+    }
+}
 
 @media (max-width: 768px) {
 
@@ -110,6 +126,22 @@ nav {
 
 @media(max-width: 460px) {
 
+.section-1 {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+    .containerText {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+
+        p{
+            width: 80%;
+        }
+    }
+}
 
     footer {
         padding: 2rem 5% 1rem;
